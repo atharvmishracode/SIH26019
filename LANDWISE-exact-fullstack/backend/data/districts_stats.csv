@@ -1,0 +1,9 @@
+district_id,district_name,land_use_pct,agri_to_urban_rate,dispute_score,climate_risk,population_density
+1,Pune,62.4,3.2,0.31,0.45,604
+2,Nashik,54.1,2.6,0.24,0.38,410
+3,Nagpur,58.9,2.9,0.28,0.41,520
+4,Jaipur,49.7,4.1,0.35,0.52,340
+5,Lucknow,66.2,3.8,0.42,0.36,780
+6,Bhopal,51.3,2.4,0.22,0.33,390
+7,Coimbatore,60.5,3.0,0.27,0.40,470
+8,Guwahati,45.8,2.1,0.30,0.58,290

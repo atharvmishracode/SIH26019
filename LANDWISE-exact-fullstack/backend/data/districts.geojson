@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "district_id": 1, "district_name": "Pune" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[73.75,18.45],[73.95,18.45],[73.95,18.65],[73.75,18.65],[73.75,18.45]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 2, "district_name": "Nashik" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[73.70,19.90],[73.90,19.90],[73.90,20.10],[73.70,20.10],[73.70,19.90]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 3, "district_name": "Nagpur" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[79.00,21.05],[79.20,21.05],[79.20,21.25],[79.00,21.25],[79.00,21.05]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 4, "district_name": "Jaipur" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[75.70,26.80],[75.90,26.80],[75.90,27.00],[75.70,27.00],[75.70,26.80]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 5, "district_name": "Lucknow" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[80.85,26.75],[81.05,26.75],[81.05,26.95],[80.85,26.95],[80.85,26.75]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 6, "district_name": "Bhopal" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.30,23.15],[77.50,23.15],[77.50,23.35],[77.30,23.35],[77.30,23.15]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 7, "district_name": "Coimbatore" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.90,10.95],[77.10,10.95],[77.10,11.15],[76.90,11.15],[76.90,10.95]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "district_id": 8, "district_name": "Guwahati" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[91.65,26.05],[91.85,26.05],[91.85,26.25],[91.65,26.25],[91.65,26.05]]]
+      }
+    }
+  ]
+}

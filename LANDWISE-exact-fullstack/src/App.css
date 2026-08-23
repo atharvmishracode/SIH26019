@@ -1,0 +1,262 @@
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.navbar-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.navbar-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.navbar-subtitle {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  color: var(--slate);
+  line-height: 1.3;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 26px;
+}
+
+.navbar-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink);
+  border-bottom: 2px solid transparent;
+  padding-bottom: 4px;
+}
+
+.navbar-link.active {
+  font-weight: 700;
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+
+.navbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+}
+
+.btn-outline {
+  border: 1px solid var(--green);
+  background: #fff;
+  color: var(--green);
+}
+
+.btn-solid {
+  border: none;
+  background: var(--green);
+  color: #fff;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.3px;
+  padding: 2px 7px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.tag-real {
+  border: 1px solid var(--green);
+  color: var(--green);
+  background: var(--green-light);
+}
+
+.tag-mock {
+  border: 1px solid var(--amber);
+  color: var(--amber);
+  background: #FBF0E4;
+}
+
+/* ---------- Feature grid ---------- */
+.feature-grid {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.feature-card {
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid var(--line);
+}
+
+.feature-card h4 {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  color: var(--ink);
+  margin: 0;
+}
+
+.feature-card p {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--slate);
+  margin: 0;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.feature-link {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--green-dark);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ---------- Stats bar ---------- */
+.stats-bar {
+  margin: 0 40px 8px;
+  padding: 20px 24px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stats-note {
+  margin: 8px 40px 40px;
+  font-family: var(--font-sans);
+  font-size: 11.5px;
+  color: var(--slate);
+  font-style: italic;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--green-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-value {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.stat-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  color: var(--slate);
+}
+
+/* ---------- Dashboard grid ---------- */
+.district-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.district-box {
+  aspect-ratio: 1.3;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+}
+
+.district-box.selected {
+  border: 2px solid var(--green-dark);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 28px 40px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-sans);
+  font-size: 12px;
+  color: var(--slate);
+}
